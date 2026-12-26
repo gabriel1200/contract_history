@@ -2,7 +2,7 @@ player_string,matched_name,player_id,method,candidates_considered
 (James) Mike Scott,Mike Scott,203118.0,paren_stripped,0
 (Sean) Chris Smith,Chris Smith,203147.0,paren_stripped,0
 (William) Tony Parker,Tony Parker,2225.0,paren_stripped,0
-A.J. Dybantsa,AJ Dybantsa,1643407.0,nba_api_static,0
+A.J. Dybantsa,AJ Dybantsa,1643407.0,normalized,0
 A.J. Green,AJ Green,1631260.0,normalized,0
 A.J. Griffin,AJ Griffin,1631100.0,normalized,0
 A.J. Hammons,AJ Hammons,1627773.0,normalized,0
@@ -175,13 +175,13 @@ Bobby Brown,Bobby Brown,201628.0,exact,0
 Bobby Portis,Bobby Portis Jr.,1626171.0,normalized,0
 Bobi Klintman,Bobi Klintman,1641752.0,exact,0
 Bogdan Bogdanovic,Bogdan Bogdanović,203992.0,normalized,0
-Bogoljub Markovic,Bogoljub Marković,1642881.0,nba_api_static,0
+Bogoljub Markovic,Bogoljub Marković,1642881.0,normalized,0
 Bojan Bogdanovic,Bojan Bogdanovic,202711.0,exact,0
 Bol Bol,Bol Bol,1629626.0,exact,0
 Bonzie Colson,Bonzie Colson,1629045.0,exact,0
 Boris Diaw,Boris Diaw,2564.0,exact,0
 Brad Wanamaker,Brad Wanamaker,202954.0,exact,0
-Braden Smith,Braden Smith,1643552.0,nba_api_static,0
+Braden Smith,Braden Smith,1643552.0,exact,0
 Bradley Beal,Bradley Beal,203078.0,exact,0
 Brandan Wright,Brandan Wright,201148.0,exact,0
 Branden Carlson,Branden Carlson,1642382.0,exact,0
@@ -245,7 +245,7 @@ Cam Spencer,Cam Spencer,1642285.0,exact,0
 Cam Whitmore,Cam Whitmore,1641715.0,exact,0
 Cameron Bairstow,Cameron Bairstow,203946.0,exact,0
 Cameron Boozer,Cameron Boozer,1643409.0,exact,0
-Cameron Carr,Cameron Carr,1643418.0,nba_api_static,0
+Cameron Carr,Cameron Carr,1643418.0,exact,0
 Cameron Christie / Cam Christie,Cam Christie,1642353.0,slash_variant,0
 Cameron Corhen,Cameron Corhen,1643723.0,nba_api_static,0
 Cameron Johnson,Cameron Johnson,1629661.0,exact,0
@@ -264,7 +264,7 @@ Carmelo Anthony,Carmelo Anthony,2546.0,exact,0
 Caron Butler,Caron Butler,2406.0,exact,0
 Carrick Felix,Carrick Felix,203467.0,exact,0
 Carsen Edwards,Carsen Edwards,1629035.0,exact,0
-Carson Cooper,Carson Cooper,1643721.0,nba_api_static,0
+Carson Cooper,Carson Cooper,1643721.0,exact,0
 Carter Bryant,Carter Bryant,1642868.0,exact,0
 Cartier Martin,Cartier Martin,201858.0,exact,0
 Cason Wallace,Cason Wallace,1641717.0,exact,0
@@ -298,6 +298,7 @@ Chris Andersen,Chris Andersen,2365.0,exact,0
 Chris Babb,Chris Babb,203569.0,exact,0
 Chris Bosh,Chris Bosh,2547.0,exact,0
 Chris Boucher,Chris Boucher,1628449.0,exact,0
+Chris Cenac Jr.,Chris Cenac Jr.,1643416.0,exact,0
 Chris Chiozza,Chris Chiozza,1629185.0,exact,0
 Chris Clemons,Chris Clemons,1629598.0,exact,0
 Chris Copeland,Chris Copeland,203142.0,exact,0
@@ -366,7 +367,7 @@ DaQuan Jeffries,DaQuan Jeffries,1629610.0,exact,0
 DaRon Holmes II,DaRon Holmes II,1641747.0,exact,0
 Daeqwon Plowden,Daeqwon Plowden,1631342.0,exact,0
 Dahntay Jones,Dahntay Jones,2563.0,exact,0
-Dailyn Swain,Dailyn Swain,1643517.0,nba_api_static,0
+Dailyn Swain,Dailyn Swain,1643517.0,exact,0
 Dairis Bertans,Dairis Bertans,1629541.0,exact,0
 Daishen Nix,Daishen Nix,1630227.0,exact,0
 Dakari Johnson,Dakari Johnson,1626177.0,exact,0
@@ -485,7 +486,7 @@ Diamond Stone,Diamond Stone,1627754.0,exact,0
 Diante Garrett,Diante Garrett,203197.0,exact,0
 Dillon Brooks,Dillon Brooks,1628415.0,exact,0
 Dillon Jones,Dillon Jones,1641794.0,exact,0
-Dillon Mitchell,Dillon Mitchell,1641759.0,nba_api_static,0
+Dillon Mitchell,Dillon Mitchell,1641759.0,exact,0
 Dion Waiters,Dion Waiters,203079.0,exact,0
 Dionte Christmas,Dionte Christmas,202091.0,exact,0
 Dirk Nowitzki,Dirk Nowitzki,1717.0,exact,0
@@ -812,6 +813,7 @@ Jaren Jackson Jr.,Jaren Jackson Jr.,1628991.0,exact,0
 Jarkel Joiner,Jarkel Joiner,1641935.0,nba_api_static,0
 Jarnell Stokes,Jarnell Stokes,203950.0,exact,0
 Jaron Blossomgame,Jaron Blossomgame,1628417.0,exact,0
+Jaron Pierre Jr.,Jaron Pierre Jr.,1643555.0,exact,0
 Jarred Vanderbilt,Jarred Vanderbilt,1629020.0,exact,0
 Jarrell Brantley,Jarrell Brantley,1629714.0,exact,0
 Jarrett Allen,Jarrett Allen,1628386.0,exact,0
@@ -974,7 +976,7 @@ Jose Calderon,Jose Calderon,101181.0,exact,0
 Jose Juan Barea / Jose Barea / J.J. Barea,J.J. Barea,200826.0,slash_variant,0
 Josh Childress,Josh Childress,2735.0,exact,0
 Josh Christopher,Josh Christopher,1630528.0,exact,0
-Josh Dix,Josh Dix,1643717.0,nba_api_static,0
+Josh Dix,Josh Dix,1643717.0,exact,0
 Josh Giddey,Josh Giddey,1630581.0,exact,0
 Josh Green,Josh Green,1630182.0,exact,0
 Josh Hall,Josh Hall,1630221.0,exact,0
@@ -1034,7 +1036,7 @@ Kai Jones,Kai Jones,1630539.0,exact,0
 Kaiser Gates,Kaiser Gates,1629232.0,exact,0
 Kalin Lucas,Kalin Lucas,203564.0,exact,0
 Kam Jones,Kam Jones,1642880.0,exact,0
-Karim Lopez,Karim Lopez,1643510.0,nba_api_static,0
+Karim Lopez,Karim López,1643510.0,normalized,0
 Karim Mane,Karim Mane,1630211.0,exact,0
 Karl-Anthony Towns,Karl-Anthony Towns,1626157.0,exact,0
 Karlo Matkovic,Karlo Matković,1631255.0,normalized,0
@@ -1206,7 +1208,7 @@ Malcolm Miller,Malcolm Miller,1626259.0,exact,0
 Malcolm Thomas (b. 1988-11-08),Malcolm Thomas,202952.0,paren_stripped,0
 Malevy Leons,Malevy Leons,1642502.0,exact,0
 Malik Beasley,Malik Beasley,1627736.0,exact,0
-Malik Dia,Malik Dia,1643738.0,nba_api_static,0
+Malik Dia,Malik Dia,1643738.0,exact,0
 Malik Fitts,Malik Fitts,1630238.0,exact,0
 Malik Monk,Malik Monk,1628370.0,exact,0
 Malik Newman,Malik Newman,1629005.0,exact,0
@@ -1280,7 +1282,7 @@ Maxime Raynaud,Maxime Raynaud,1642875.0,exact,0
 Maximilian Kleber / Maxi Kleber,Maxi Kleber,1628467.0,slash_variant,0
 Maxwell Lewis,Maxwell Lewis,1641721.0,exact,0
 McKinley Wright IV,McKinley Wright IV,1630593.0,exact,0
-Meleek Thomas,Meleek Thomas,1643509.0,nba_api_static,0
+Meleek Thomas,Meleek Thomas,1643509.0,exact,0
 Melvin Ely,Melvin Ely,2408.0,exact,0
 Melvin Frazier Jr.,Melvin Frazier Jr.,1628982.0,exact,0
 Metta World Peace / Ron Artest,Metta World Peace,1897.0,slash_variant,0

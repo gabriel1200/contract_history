@@ -46,6 +46,8 @@ START_DATE = date.fromisoformat("2014-01-01")
 END_DATE = date.today()
 
 UNFLARE_URL = "http://localhost:5002/scrape"
+# The site rate limits (Cloudflare 1015 / HTTP 429 after 4-5 quick requests, 2026-11-15 to 11-17), so wait between requests.
+REQUEST_PAUSE_SECONDS = 10
 EMPTY_RESULTS_TEXT = "there were no matching transactions found."
 
 TEAM_NICKNAMES = [
@@ -271,14 +273,18 @@ def rows_from_dataframe(df: pd.DataFrame) -> tuple[list[ContractRow], list[Trade
 
 
 async def scrape_team(
-    team: str, handler: UnflareRequestHandler, max_pages: int = 300,
+    team: Optional[str], handler: UnflareRequestHandler, max_pages: int = 1500,
     start_date: date = START_DATE, end_date: date = END_DATE,
 ) -> tuple[list[ContractRow], list[TradeRow], list[dict]]:
+    """One team's transactions, or every team's in one search when team is None (each row names its own team)."""
+    label = team or "All teams"
     all_contract_rows: list[ContractRow] = []
     all_trade_rows: list[TradeRow] = []
     all_movement_rows: list[dict] = []
     starting_row = 0
     for page_num in range(max_pages):
+        if page_num:
+            await asyncio.sleep(REQUEST_PAUSE_SECONDS)
         search = pst.Search(
             league=pst.League.NBA,
             transaction_types=(pst.TransactionType.Movement,),
@@ -291,21 +297,25 @@ async def scrape_team(
         df = await search.get_dataframe()
 
         if getattr(handler, "last_page_empty", False):
-            print(f"  {team}: no matching transactions in requested dates", file=sys.stderr)
+            print(f"  {label}: no matching transactions in requested dates", file=sys.stderr)
             break
 
         if df.attrs.get("errors"):
-            print(f"  {team} page {page_num}: ERROR {df.attrs['errors']}",
+            print(f"  {label} page {page_num}: ERROR {df.attrs['errors']}",
                   file=sys.stderr)
-            raise RuntimeError(f"{team} page {page_num}: {df.attrs['errors']}")
+            raise RuntimeError(f"{label} page {page_num}: {df.attrs['errors']}")
 
-        contract_rows, trade_rows, movement_rows = rows_from_dataframe(df)
+        if team is None:
+            unknown = sorted(set(df["Team"].astype(str)) - set(TEAM_NICKNAMES))
+            if unknown:
+                print(f"  skipping rows from other teams: {', '.join(unknown)}", file=sys.stderr)
+        contract_rows, trade_rows, movement_rows = rows_from_dataframe(df if team else df[df["Team"].isin(TEAM_NICKNAMES)])
         all_contract_rows.extend(contract_rows)
         all_trade_rows.extend(trade_rows)
         all_movement_rows.extend(movement_rows)
 
         total_pages = df.attrs.get("pages", 0)
-        print(f"  {team}: row {starting_row} -> {len(contract_rows)} contract, "
+        print(f"  {label}: row {starting_row} -> {len(contract_rows)} contract, "
               f"{len(trade_rows)} trade rows, {len(movement_rows)} other movements (page {page_num + 1} of {total_pages})",
               file=sys.stderr)
 
@@ -313,7 +323,7 @@ async def scrape_team(
             break
         starting_row += 25
     else:
-        raise RuntimeError(f"{team}: reached max_pages={max_pages} before the last page")
+        raise RuntimeError(f"{label}: reached max_pages={max_pages} before the last page")
 
     return all_contract_rows, all_trade_rows, all_movement_rows
 
@@ -360,7 +370,8 @@ async def main(teams: list[str], browser: bool = False, delay: float = 1.0,
             ctx = await p.chromium.launch_persistent_context(
                 os.path.join(os.path.dirname(os.path.abspath(__file__)), "chrome_profile"),
                 channel="chrome", headless=False, no_viewport=True,
-                args=["--disable-blink-features=AutomationControlled"],
+                # Wayland: under WSLg, Chrome's default X11 window crashes on launch (SIGTRAP, 2026-12-26).
+                args=["--disable-blink-features=AutomationControlled", "--ozone-platform=wayland"],
                 ignore_default_args=["--enable-automation"],
             )
             page = ctx.pages[0] if ctx.pages else await ctx.new_page()
@@ -417,14 +428,30 @@ def merge_scraped_rows(path: str, rows: pd.DataFrame, teams: list[str],
     return rows
 
 
+def saved_rows_between(start_date: date, end_date: date) -> int:
+    """How many contract, trade and movement rows are already saved for these dates."""
+    total = 0
+    for kind in ("contracts", "trades", "movements"):
+        path = f"psx_{kind}_v2_2014_present.csv"
+        if os.path.exists(path):
+            dates = pd.read_csv(path, usecols=["date"])["date"].astype(str)
+            total += int(dates.between(start_date.isoformat(), end_date.isoformat()).sum())
+    return total
+
+
 async def _run(teams: list[str], handler, start_date: date = START_DATE,
                end_date: date = END_DATE, refresh_range: bool = False):
 
     all_contract_rows: list[ContractRow] = []
     all_trade_rows: list[TradeRow] = []
     all_movement_rows: list[dict] = []
-    for team in teams:
-        print(f"Scraping {team}...", file=sys.stderr)
+    # Every team is one search, not 30: about 2-11 pages for a month instead of 30 or more requests.
+    searches = [None] if set(teams) == set(TEAM_NICKNAMES) else teams
+    for number, team in enumerate(searches):
+        if number:
+            await asyncio.sleep(REQUEST_PAUSE_SECONDS)
+        label = team or "all teams"
+        print(f"Scraping {label}...", file=sys.stderr)
         try:
             contract_rows, trade_rows, movement_rows = await scrape_team(
                 team, handler, start_date=start_date, end_date=end_date
@@ -433,8 +460,16 @@ async def _run(teams: list[str], handler, start_date: date = START_DATE,
             all_trade_rows.extend(trade_rows)
             all_movement_rows.extend(movement_rows)
         except Exception as e:
-            print(f"  ERROR on {team}: {e!r}", file=sys.stderr)
-            raise RuntimeError(f"Scrape failed for {team}; existing CSVs were not changed") from e
+            print(f"  ERROR on {label}: {e!r}", file=sys.stderr)
+            raise RuntimeError(f"Scrape failed for {label}; existing CSVs were not changed") from e
+
+    if searches == [None]:
+        # The merge below replaces the whole date range for every team, so a short answer must not get that far.
+        fetched = len(all_contract_rows) + len(all_trade_rows) + len(all_movement_rows)
+        saved = saved_rows_between(start_date, end_date)
+        if fetched < 0.8 * saved:
+            raise RuntimeError(f"Only {fetched} rows came back for dates that already have {saved} saved; "
+                               "existing CSVs were not changed")
 
     contracts_path = "psx_contracts_v2_2014_present.csv"
     if all_contract_rows:

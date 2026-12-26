@@ -98,3 +98,50 @@ def test_browser_empty_results_finish_team_without_waiting(monkeypatch):
     assert asyncio.run(scraper.scrape_team(
         "Pacers", handler, start_date=date(2026, 9, 24), end_date=date(2026, 10, 15),
     )) == ([], [], [])
+
+
+class PagedSearch:
+    """Two pages of an all-teams search, with one row from a team outside the list."""
+    pages = [[("2026-11-20", "Hawks", "A B", "", "signed free agent to a 1-year contract"),
+              ("2026-11-20", "Celtics", "", "C D", "waived")],
+             [("2026-11-21", "Lakers", "E F", "", "activated from IL"), ("2026-11-21", "Colonels", "G H", "", "waived")]]
+    asked = []
+
+    def __init__(self, team=None, starting_row=0, **kwargs):
+        self.number = starting_row // 25
+        PagedSearch.asked.append((team, starting_row))
+
+    async def get_dataframe(self):
+        frame = pd.DataFrame(self.pages[self.number], columns=["Date", "Team", "Acquired", "Relinquished", "Notes"])
+        frame.attrs["pages"] = 2
+        return frame
+
+
+def test_all_teams_are_one_search_and_other_rows_are_skipped(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(scraper, "REQUEST_PAUSE_SECONDS", 0)
+    monkeypatch.setattr(scraper.pst, "Search", PagedSearch)
+    PagedSearch.asked = []
+    pd.DataFrame([{"date": "2026-11-01", "team": "Hawks", "acquired": "", "relinquished": "Old", "notes": "waived"}]
+                 ).to_csv("psx_movements_v2_2014_present.csv", index=False)
+    asyncio.run(scraper._run(scraper.TEAM_NICKNAMES, object(), date(2026, 11, 15), date(2026, 11, 30), True))
+    assert PagedSearch.asked == [(None, 0), (None, 25)]
+    moves = pd.read_csv("psx_movements_v2_2014_present.csv")
+    assert sorted(moves.team) == ["Celtics", "Hawks", "Lakers"]
+    assert pd.read_csv("psx_contracts_v2_2014_present.csv").team.tolist() == ["Hawks"]
+
+
+def test_a_short_all_teams_answer_never_replaces_saved_rows(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    path = tmp_path / "psx_movements_v2_2014_present.csv"
+    pd.DataFrame([{"date": "2026-11-20", "team": "Hawks", "acquired": "", "relinquished": f"P{i}", "notes": "waived"}
+                  for i in range(10)]).to_csv(path, index=False)
+    original = path.read_bytes()
+
+    async def nothing(*args, **kwargs):
+        return [], [], []
+
+    monkeypatch.setattr(scraper, "scrape_team", nothing)
+    with pytest.raises(RuntimeError, match="Only 0 rows"):
+        asyncio.run(scraper._run(scraper.TEAM_NICKNAMES, object(), date(2026, 11, 15), date(2026, 11, 30), True))
+    assert path.read_bytes() == original

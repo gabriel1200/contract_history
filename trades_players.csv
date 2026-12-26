@@ -1503,6 +1503,7 @@ date,team,counterparty,side,player_string,player_id,matched_name,match_method
 2026-08-20,Wizards,"Cavaliers, Clippers, Hornets, Nuggets",acquired,Tre Mann,1630544,Tre Mann,exact
 2026-09-27,Hornets,Bulls,acquired,Rob Dillingham,1642265,Rob Dillingham,exact
 2026-09-27,Bulls,Hornets,acquired,Buddy Hield,1627741,Buddy Hield,exact
+2026-11-08,Thunder,Kings,acquired,Nique Clifford,1642363,Nique Clifford,exact
 2014-01-07,Celtics,"Grizzlies, Thunder",relinquished,Courtney Lee,201584,Courtney Lee,exact
 2014-01-15,Celtics,"Heat, Warriors",relinquished,Jordan Crawford,202348,Jordan Crawford,exact
 2014-01-15,Celtics,"Heat, Warriors",relinquished,MarShon Brooks,202705,MarShon Brooks,exact
@@ -3003,3 +3004,4 @@ date,team,counterparty,side,player_string,player_id,matched_name,match_method
 2026-08-20,Wizards,"Cavaliers, Clippers, Hornets, Nuggets",relinquished,Julian Reese,1642882,Julian Reese,exact
 2026-09-27,Hornets,Bulls,relinquished,Buddy Hield,1627741,Buddy Hield,exact
 2026-09-27,Bulls,Hornets,relinquished,Rob Dillingham,1642265,Rob Dillingham,exact
+2026-11-08,Kings,Thunder,relinquished,Nique Clifford,1642363,Nique Clifford,exact

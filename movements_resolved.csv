@@ -309,8 +309,8 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2025-10-30,Celtics,Baylor Scheierman,,team exercised contract option through 2026-27,,,Baylor Scheierman,1631248,Baylor Scheierman,exact
 2026-03-01,Celtics,,Dalano Banton,player became an unrestricted free agent,,,Dalano Banton,1630625,Dalano Banton,exact
 2026-04-04,Celtics,,Charles Bassey,player became an unrestricted free agent,,,Charles Bassey,1629646,Charles Bassey,exact
-2026-06-23,Celtics,Chris Cenac Jr.,,2026 NBA draft first round pick (#27 overall),,,Chris Cenac Jr.,,,
-2026-06-24,Celtics,Dillon Mitchell,,2026 NBA draft second round pick (#40 overall),,,Dillon Mitchell,1641759,Dillon Mitchell,nba_api_static
+2026-06-23,Celtics,Chris Cenac Jr.,,2026 NBA draft first round pick (#27 overall),,,Chris Cenac Jr.,1643416,Chris Cenac Jr.,exact
+2026-06-24,Celtics,Dillon Mitchell,,2026 NBA draft second round pick (#40 overall),,,Dillon Mitchell,1641759,Dillon Mitchell,exact
 2026-06-27,Celtics,,Ron Harper Jr.,team declined contract option for 2026-27,,,Ron Harper Jr.,1631199,Ron Harper Jr.,exact
 2026-06-29,Celtics,,Amari Williams,team declined contract option for 2026-27,,,Amari Williams,1642873,Amari Williams,exact
 2026-06-29,Celtics,,Amari Williams,team declined to tender qualifying offer,,,Amari Williams,1642873,Amari Williams,exact
@@ -1489,8 +1489,8 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2026-05-18,Bulls,Acie Law,,hired as vice president of player personnel,,,,,,
 2026-05-18,Bulls,Stephen Mervis,,hired as senior vice president of basketball operations,,,,,,
 2026-06-23,Bulls,Caleb Wilson,,2026 NBA draft first round pick (#4 overall),,,Caleb Wilson,1643410,Caleb Wilson,exact
-2026-06-23,Bulls,Dailyn Swain,,2026 NBA draft first round pick (#15 overall),,,Dailyn Swain,1643517,Dailyn Swain,nba_api_static
-2026-06-24,Bulls,Braden Smith,,2026 NBA draft second round pick (#38 overall),,,Braden Smith,1643552,Braden Smith,nba_api_static
+2026-06-23,Bulls,Dailyn Swain,,2026 NBA draft first round pick (#15 overall),,,Dailyn Swain,1643517,Dailyn Swain,exact
+2026-06-24,Bulls,Braden Smith,,2026 NBA draft second round pick (#38 overall),,,Braden Smith,1643552,Braden Smith,exact
 2026-06-24,Bulls,Vsevolod Ishchenko,,2026 NBA draft second round pick (#56 overall),,,Vsevolod Ishchenko,,,
 2026-06-26,Bulls,Mouhamadou Gueye,,team exercised contract option through 2026-27,,,Mouhamadou Gueye,1631338,Mouhamadou Gueye,exact
 2026-06-27,Bulls,Leonard Miller,,team exercised contract option through 2026-27,,,Leonard Miller,1631159,Leonard Miller,exact
@@ -2885,7 +2885,7 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2026-02-09,Pistons,,Dario Saric,waived,waived,relinquished,Dario Saric,203967,Dario Saric,exact
 2026-04-07,Pistons,,Bobi Klintman,waived,waived,relinquished,Bobi Klintman,1641752,Bobi Klintman,exact
 2026-06-22,Pistons,Jalen Duren,,"team tendered qualifying offer, making player a restricted free agent",,,Jalen Duren,1631105,Jalen Duren,exact
-2026-06-23,Pistons,Karim Lopez,,2026 NBA draft first round pick (#21 overall),,,Karim Lopez,1643510,Karim Lopez,nba_api_static
+2026-06-23,Pistons,Karim Lopez,,2026 NBA draft first round pick (#21 overall),,,Karim Lopez,1643510,Karim López,normalized
 2026-06-29,Pistons,,Wendell Moore Jr.,team declined to tender qualifying offer,,,Wendell Moore Jr.,1631111,Wendell Moore Jr.,exact
 2026-06-29,Pistons,Daniss Jenkins,,team exercised contract option through 2026-27,,,Daniss Jenkins,1642450,Daniss Jenkins,exact
 2026-06-29,Pistons,Tolu Smith,,team exercised contract option through 2026-27,,,Tolu Smith,1642449,Tolu Smith,exact
@@ -5733,7 +5733,7 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2025-02-27,Bucks,,Liam Robbins,waived,waived,relinquished,Liam Robbins,1641857,Liam Robbins,exact
 2025-06-14,Bucks,Jeff Snedeker,,hired as treainer and traveling secretary,,,,,,
 2025-06-21,Bucks,Pat Connaughton,,player exercised 1-year $9.4M contract option through 2025-26,,,Pat Connaughton,1626192,Pat Connaughton,exact
-2025-06-26,Bucks,Bogoljub Markovic,,2025 NBA draft second round pick (#47 overall),,,Bogoljub Markovic,1642881,Bogoljub Marković,nba_api_static
+2025-06-26,Bucks,Bogoljub Markovic,,2025 NBA draft second round pick (#47 overall),,,Bogoljub Markovic,1642881,Bogoljub Marković,normalized
 2025-06-27,Bucks,,Kevin Porter Jr.,player declined 1-year $2.6M contract option for 2025-26,,,Kevin Porter Jr.,1629645,Kevin Porter Jr.,exact
 2025-06-29,Bucks,,Bobby Portis,player declined 1-year $13.4M contract option for 2025-26,,,Bobby Portis,1626171,Bobby Portis Jr.,normalized
 2025-06-29,Bucks,Ryan Rollins,,"team tendered qualifying offer, making player a restricted free agent",,,Ryan Rollins,1631157,Ryan Rollins,exact
@@ -6488,7 +6488,7 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2025-11-15,Pelicans,,Willie Green,fired as head coach,,,,,,
 2025-11-15,Pelicans,James Borrego,,hired as interim head coach,,,,,,
 2026-02-06,Pelicans,,Dalen Terry,waived,waived,relinquished,Dalen Terry,1631207,Dalen Terry,exact
-2026-06-24,Pelicans,Jaron Pierre Jr.,,2026 NBA draft second round pick (#58 overall),,,Jaron Pierre Jr.,,,
+2026-06-24,Pelicans,Jaron Pierre Jr.,,2026 NBA draft second round pick (#58 overall),,,Jaron Pierre Jr.,1643555,Jaron Pierre Jr.,exact
 2026-06-25,Pelicans,Karlo Matkovic,,team exercised contract option through 2026-27,,,Karlo Matkovic,1631255,Karlo Matković,normalized
 2026-06-27,Pelicans,Hunter Dickinson,,"team tendered qualifying offer, making player a restricted free agent",,,Hunter Dickinson,1630621,Hunter Dickinson,exact
 2026-06-29,Pelicans,,Josh Oduro,team declined to tender qualifying offer,,,Josh Oduro,1642490,Josh Oduro,exact
@@ -6901,7 +6901,7 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2025-10-18,Knicks,,Matt Ryan,waived,waived,relinquished,Matt Ryan,1630346,Matt Ryan,exact
 2025-10-31,Knicks,Pacome Dadiet,,team exercised contract option through 2026-27,,,Pacome Dadiet,1642359,Pacôme Dadiet,normalized
 2026-01-07,Knicks,,Tosan Evbuomwan,waived,waived,relinquished,Tosan Evbuomwan,1641787,Tosan Evbuomwan,exact
-2026-06-23,Knicks,Cameron Carr,,2026 NBA draft first round pick (#24 overall),,,Cameron Carr,1643418,Cameron Carr,nba_api_static
+2026-06-23,Knicks,Cameron Carr,,2026 NBA draft first round pick (#24 overall),,,Cameron Carr,1643418,Cameron Carr,exact
 2026-06-24,Knicks,Bruce Thornton,,2026 NBA draft second round pick (#31 overall),,,Bruce Thornton,1643570,Bruce Thornton,exact
 2026-06-24,Knicks,Nick Martinelli,,2026 NBA draft second round pick (#55 overall),,,Nick Martinelli,1643568,Nick Martinelli,exact
 2026-06-26,Knicks,,Jose Alvarado,player declined contract option for 2026-27,,,Jose Alvarado,1630631,Jose Alvarado,exact
@@ -9169,7 +9169,7 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2026-03-04,Kings,,Killian Hayes,player became an unrestricted free agent,,,Killian Hayes,1630165,Killian Hayes,exact
 2026-04-05,Kings,,DaQuan Jeffries,player became an unrestricted free agent,,,DaQuan Jeffries,1629610,DaQuan Jeffries,exact
 2026-06-23,Kings,Darius Acuff Jr.,,2026 NBA draft first round pick (#7 overall),,,Darius Acuff Jr.,1643411,Darius Acuff Jr.,exact
-2026-06-24,Kings,Meleek Thomas,,2026 NBA draft second round pick (#34 overall),,,Meleek Thomas,1643509,Meleek Thomas,nba_api_static
+2026-06-24,Kings,Meleek Thomas,,2026 NBA draft second round pick (#34 overall),,,Meleek Thomas,1643509,Meleek Thomas,exact
 2026-06-24,Kings,Emanuel Sharp,,2026 NBA draft second round pick (#45 overall),,,Emanuel Sharp,1643567,Emanuel Sharp,exact
 2026-06-27,Kings,Daeqwon Plowden,,"team tendered qualifying offer, making player a restricted free agent",,,Daeqwon Plowden,1631342,Daeqwon Plowden,exact
 2026-06-29,Kings,,Killian Hayes,team declined contract option for 2026-27,,,Killian Hayes,1630165,Killian Hayes,exact
@@ -10627,7 +10627,7 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2026-02-26,Wizards,,Alondes Williams,player became an unrestricted free agent,,,Alondes Williams,1631214,Alondes Williams,exact
 2026-06-17,Wizards,,Trae Young,player declined contract option for 2026-27,,,Trae Young,1629027,Trae Young,exact
 2026-06-19,Wizards,D'Angelo Russell,,player exercised contract option through 2026-27,,,D'Angelo Russell,1626156,D'Angelo Russell,exact
-2026-06-23,Wizards,A.J. Dybantsa,,2026 NBA draft first round pick (#1 overall),,,A.J. Dybantsa,1643407,AJ Dybantsa,nba_api_static
+2026-06-23,Wizards,A.J. Dybantsa,,2026 NBA draft first round pick (#1 overall),,,A.J. Dybantsa,1643407,AJ Dybantsa,normalized
 2026-06-24,Wizards,Izaiyah Nelson,,2026 NBA draft second round pick (#51 overall),,,Izaiyah Nelson,1643593,Izaiyah Nelson,nba_api_static
 2026-06-24,Wizards,Malique Lewis,,2026 NBA draft second round pick (#60 overall),,,Malique Lewis,,,
 2026-06-29,Wizards,,Jamir Watkins,team declined contract option for 2026-27,,,Jamir Watkins,1642364,Jamir Watkins,exact
@@ -11168,65 +11168,132 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2026-09-25,Grizzlies,,D'Angelo Russell,waived,waived,relinquished,D'Angelo Russell,1626156,D'Angelo Russell,exact
 2026-09-25,Kings,,Gabe Levin,waived,waived,relinquished,Gabe Levin,,,
 2026-09-25,Kings,,Tyrone Marshall Jr.,waived,waived,relinquished,Tyrone Marshall Jr.,,,
+2026-09-26,Hornets,,Ryan Nembhard,waived,waived,relinquished,Ryan Nembhard,1642948,Ryan Nembhard,exact
+2026-09-26,Clippers,,Hunter Sallis,waived,waived,relinquished,Hunter Sallis,1642282,Hunter Sallis,exact
+2026-09-26,Clippers,,Jason Preston,waived,waived,relinquished,Jason Preston,1630554,Jason Preston,exact
+2026-09-26,Grizzlies,,Brendan Hausen,waived,waived,relinquished,Brendan Hausen,,,
+2026-09-26,Grizzlies,,Eric Dixon,waived,waived,relinquished,Eric Dixon,,,
+2026-09-26,Grizzlies,,Kira Lewis Jr.,waived,waived,relinquished,Kira Lewis Jr.,1630184,Kira Lewis Jr.,exact
+2026-09-26,Grizzlies,,Yuri Collins,waived,waived,relinquished,Yuri Collins,1641879,Yuri Collins,exact
+2026-09-26,Knicks,,Jaden Akins,waived,waived,relinquished,Jaden Akins,1643022,Jaden Akins,exact
+2026-09-27,Nets,,Nick Pringle,waived,waived,relinquished,Nick Pringle,,,
+2026-09-27,Pistons,,Gary Harris,waived,waived,relinquished,Gary Harris,203914,Gary Harris,exact
+2026-09-27,Warriors,,Nicholas Boyd / Nick Boyd,waived,waived,relinquished,Nicholas Boyd / Nick Boyd,,,
+2026-09-27,Lakers,,Chase Ross,waived,waived,relinquished,Chase Ross,,,
+2026-09-27,Lakers,,Meechie Johnson,waived,waived,relinquished,Meechie Johnson,,,
+2026-09-27,Knicks,,Bryson Warren,waived,waived,relinquished,Bryson Warren,,,
+2026-09-27,Wizards,,KeShawn Murphy,waived,waived,relinquished,KeShawn Murphy,,,
+2026-09-28,Hornets,,Rob Dillingham,waived,waived,relinquished,Rob Dillingham,1642265,Rob Dillingham,exact
+2026-09-28,Grizzlies,,Lawson Lovering,waived,waived,relinquished,Lawson Lovering,1643133,Lawson Lovering,exact
+2026-10-01,Bulls,,Marquel Sutton,waived,waived,relinquished,Marquel Sutton,,,
+2026-10-01,Bulls,,Peter Suder,waived,waived,relinquished,Peter Suder,,,
+2026-10-05,Bulls,,Isaiah Stevens,waived,waived,relinquished,Isaiah Stevens,1641815,Isaiah Stevens,exact
+2026-09-30,Nuggets,,K.J. Simpson,waived,waived,relinquished,K.J. Simpson,1642354,KJ Simpson,normalized
+2026-10-01,Rockets,,Rafael Castro,waived,waived,relinquished,Rafael Castro,1643572,Rafael Castro,nba_api_static
+2026-10-02,Grizzlies,,Jordan Hawkins,waived,waived,relinquished,Jordan Hawkins,1641722,Jordan Hawkins,exact
+2026-10-05,Bucks,,John Butler Jr.,waived,waived,relinquished,John Butler Jr.,1631219,John Butler Jr.,exact
+2026-09-30,Knicks,,John Konchar,waived,waived,relinquished,John Konchar,1629723,John Konchar,exact
+2026-09-30,Knicks,,N'Faly Dante,waived,waived,relinquished,N'Faly Dante,1642368,N'Faly Dante,exact
+2026-09-30,Knicks,,Toby Okani,waived,waived,relinquished,Toby Okani,1643253,Toby Okani,exact
+2026-10-05,Magic,,Mike Sharavjamts,waived,waived,relinquished,Mike Sharavjamts,,,
+2026-09-30,Blazers,,Hyunjung Lee / Lee Hyun-jung,waived,waived,relinquished,Hyunjung Lee / Lee Hyun-jung,,,
+2026-10-04,Kings,,Sean East II,waived,waived,relinquished,Sean East II,,,
+2026-10-04,Kings,,Viktor Lakhin,waived,waived,relinquished,Viktor Lakhin,,,
+2026-10-05,Raptors,,Andre Jackson Jr.,waived,waived,relinquished,Andre Jackson Jr.,1641748,Andre Jackson Jr.,exact
+2026-10-01,Jazz,,Jaelen House,waived,waived,relinquished,Jaelen House,,,
+2026-10-02,Wizards,,Steve Settle III,waived,waived,relinquished,Steve Settle III,,,
+2026-10-05,Wizards,,Jazian Gortman,waived,waived,relinquished,Jazian Gortman,1641789,Jazian Gortman,exact
+2026-10-06,Clippers,,Fletcher Loyer,waived,waived,relinquished,Fletcher Loyer,,,
+2026-10-06,Thunder,,Robert McCray V,waived,waived,relinquished,Robert McCray V,,,
+2026-10-06,Magic,,Johnell Davis,waived,waived,relinquished,Johnell Davis,,,
+2026-10-06,Blazers,,Jaylen Martin,waived,waived,relinquished,Jaylen Martin,1641798,Jaylen Martin,exact
+2026-10-06,Jazz,,Terrell Brown Jr.,waived,waived,relinquished,Terrell Brown Jr.,,,
+2026-10-07,Kings,,Trhae Mitchell,waived,waived,relinquished,Trhae Mitchell,,,
+2026-10-09,Cavaliers,,Curtis Jones,waived,waived,relinquished,Curtis Jones,1642938,Curtis Jones,exact
+2026-10-09,Cavaliers,,Kadary Richmond,waived,waived,relinquished,Kadary Richmond,1642955,Kadary Richmond,exact
+2026-10-09,Lakers,,William Kyle,waived,waived,relinquished,William Kyle,,,
+2026-10-09,Heat,,Dennis Smith Jr.,waived,waived,relinquished,Dennis Smith Jr.,1628372,Dennis Smith Jr.,exact
+2026-10-09,Heat,,J'Vonne Hadley,waived,waived,relinquished,J'Vonne Hadley,,,
+2026-10-09,Heat,,Lester Quinones,waived,waived,relinquished,Lester Quinones,1631311,Lester Quiñones,normalized
+2026-10-09,Pelicans,,Christian Koloko,waived,waived,relinquished,Christian Koloko,1631132,Christian Koloko,exact
+2026-10-10,Wizards,,Skal Labissiere,waived,waived,relinquished,Skal Labissiere,1627746,Skal Labissiere,exact
+2026-10-11,Nets,,Dain Dainja,waived,waived,relinquished,Dain Dainja,,,
+2026-10-11,Nets,,Dion Brown (b),waived,waived,relinquished,Dion Brown (b),,,
+2026-10-11,Warriors,,Miles Kelly,waived,waived,relinquished,Miles Kelly,1642939,Miles Kelly,exact
+2026-10-12,Mavericks,,Christopher Mantis,waived,waived,relinquished,Christopher Mantis,,,
+2026-10-12,Mavericks,,Darin Green Jr.,waived,waived,relinquished,Darin Green Jr.,,,
+2026-10-12,Mavericks,,Matt Cross,waived,waived,relinquished,Matt Cross,,,
+2026-10-12,Nuggets,,Lonnie Walker IV,waived,waived,relinquished,Lonnie Walker IV,1629022,Lonnie Walker IV,exact
+2026-10-12,Clippers,,Yuki Kawamura,waived,waived,relinquished,Yuki Kawamura,1642530,Yuki Kawamura,exact
+2026-10-12,Pelicans,,Caleb Houstan,waived,waived,relinquished,Caleb Houstan,1631216,Caleb Houstan,exact
+2026-10-12,Kings,,Aaron Nkrumah,waived,waived,relinquished,Aaron Nkrumah,1643635,Aaron Nkrumah,nba_api_static
+2026-10-12,Kings,,Damari Monsanto,waived,waived,relinquished,Damari Monsanto,1643368,Damari Monsanto,nba_api_static
+2026-10-12,Raptors,,Chucky Hepburn,waived,waived,relinquished,Chucky Hepburn,1642935,Chucky Hepburn,exact
 2026-10-13,Hawks,,Isaac McKneely,waived,waived,relinquished,Isaac McKneely,1643724,Isaac McKneely,nba_api_static
+2026-10-13,Mavericks,,Matt Cross,waived,waived,relinquished,Matt Cross,,,
+2026-10-13,Nuggets,,Pedro Bradshaw,waived,waived,relinquished,Pedro Bradshaw,,,
+2026-10-13,Spurs,,R.J. Davis,waived,waived,relinquished,R.J. Davis,1642930,R.J. Davis,nba_api_static
+2026-10-13,Jazz,,Mohamed Wague,waived,waived,relinquished,Mohamed Wague,1643753,Mohamed Wague,nba_api_static
+2026-10-14,Cavaliers,,Jaxson Robinson / Jax Robinson,waived,waived,relinquished,Jaxson Robinson / Jax Robinson,1642283,Jaxson Robinson,nba_api_static
+2026-10-14,Nuggets,,Steven Crowl,waived,waived,relinquished,Steven Crowl,,,
+2026-10-14,Clippers,,Cameron Christie / Cam Christie,waived,waived,relinquished,Cameron Christie / Cam Christie,1642353,Cam Christie,slash_variant
+2026-10-14,Clippers,,DeAndre Williams,waived,waived,relinquished,DeAndre Williams,,,
+2026-10-14,Lakers,,Cole Swider,waived,waived,relinquished,Cole Swider,1631306,Cole Swider,exact
+2026-10-14,Lakers,,Jahmir Young,waived,waived,relinquished,Jahmir Young,1642443,Jahmir Young,exact
+2026-10-14,Spurs,,Malik Williams,waived,waived,relinquished,Malik Williams,1642013,Malik Williams,exact
+2026-10-14,Spurs,,Taelon Peter,waived,waived,relinquished,Taelon Peter,1643007,Taelon Peter,exact
+2026-10-14,Spurs,,Terry Taylor,waived,waived,relinquished,Terry Taylor,1630678,Terry Taylor,exact
+2026-10-14,Raptors,,Trey Jemison III,waived,waived,relinquished,Trey Jemison III,1641998,Trey Jemison III,exact
+2026-10-14,Jazz,,Taylor Funk,waived,waived,relinquished,Taylor Funk,1641917,Taylor Funk,nba_api_static
+2026-10-14,Jazz,,Chance Moore,waived,waived,relinquished,Chance Moore,,,
 2026-10-15,Hawks,,Giorgi Bezhanishvili,waived,waived,relinquished,Giorgi Bezhanishvili,,,
 2026-10-17,Hawks,,Cameron Corhen,waived,waived,relinquished,Cameron Corhen,1643723,Cameron Corhen,nba_api_static
 2026-10-17,Hawks,,Kobe Johnson,waived,waived,relinquished,Kobe Johnson,1642937,Kobe Johnson,nba_api_static
+2026-11-01,Hawks,Asa Newell,,team exercised contract option through 2027-28,,,Asa Newell,1642854,Asa Newell,exact
 2026-10-17,Celtics,,Gabe McGlothan,waived,waived,relinquished,Gabe McGlothan,1642440,Gabe McGlothan,nba_api_static
 2026-10-17,Celtics,,Hayden Gray,waived,waived,relinquished,Hayden Gray,1643060,Hayden Gray,exact
 2026-10-17,Celtics,,Milos Uzan,waived,waived,relinquished,Milos Uzan,1642870,Milos Uzan,nba_api_static
 2026-10-17,Celtics,,Tucker DeVries,waived,waived,relinquished,Tucker DeVries,1643620,Tucker DeVries,nba_api_static
-2026-09-27,Nets,,Nick Pringle,waived,waived,relinquished,Nick Pringle,,,
-2026-10-11,Nets,,Dain Dainja,waived,waived,relinquished,Dain Dainja,,,
-2026-10-11,Nets,,Dion Brown (b),waived,waived,relinquished,Dion Brown (b),,,
+2026-10-30,Celtics,Baylor Scheierman,,team exercised contract option through 2027-28,,,Baylor Scheierman,1631248,Baylor Scheierman,exact
+2026-10-30,Celtics,Hugo González,,team exercised contract option through 2027-28,,,Hugo González,1642864,Hugo González,exact
 2026-10-15,Nets,,Ben Humrichous,waived,waived,relinquished,Ben Humrichous,1643750,Ben Humrichous,nba_api_static
-2026-09-26,Hornets,,Ryan Nembhard,waived,waived,relinquished,Ryan Nembhard,1642948,Ryan Nembhard,exact
-2026-09-28,Hornets,,Rob Dillingham,waived,waived,relinquished,Rob Dillingham,1642265,Rob Dillingham,exact
+2026-10-29,Nets,Ben Saraf,,team exercised contract option through 2027-28,,,Ben Saraf,1642879,Ben Saraf,exact
+2026-10-29,Nets,Danny Wolf,,team exercised contract option through 2027-28,,,Danny Wolf,1642874,Danny Wolf,exact
+2026-10-29,Nets,Drake Powell,,team exercised contract option through 2027-28,,,Drake Powell,1642962,Drake Powell,exact
+2026-10-29,Nets,Nolan Traoré,,team exercised contract option through 2027-28,,,Nolan Traoré,1642849,Nolan Traore,normalized
 2026-10-15,Hornets,,Wyatt Fricks,waived,waived,relinquished,Wyatt Fricks,1643769,Wyatt Fricks,nba_api_static
 2026-10-15,Hornets,,DaJuan Gordon,waived,waived,relinquished,DaJuan Gordon,,,
 2026-10-16,Hornets,,Pat Connaughton,waived,waived,relinquished,Pat Connaughton,1626192,Pat Connaughton,exact
 2026-10-17,Hornets,,Jarkel Joiner,waived,waived,relinquished,Jarkel Joiner,1641935,Jarkel Joiner,nba_api_static
 2026-10-17,Hornets,,Latrell Wrightsell Jr.,waived,waived,relinquished,Latrell Wrightsell Jr.,,,
-2026-10-01,Bulls,,Marquel Sutton,waived,waived,relinquished,Marquel Sutton,,,
-2026-10-01,Bulls,,Peter Suder,waived,waived,relinquished,Peter Suder,,,
-2026-10-05,Bulls,,Isaiah Stevens,waived,waived,relinquished,Isaiah Stevens,1641815,Isaiah Stevens,exact
+2026-11-01,Hornets,Kon Knueppel,,team exercised contract option through 2027-28,,,Kon Knueppel,1642851,Kon Knueppel,exact
+2026-11-01,Hornets,Liam McNeeley,,team exercised contract option through 2027-28,,,Liam McNeeley,1642862,Liam McNeeley,exact
 2026-10-17,Bulls,,Brandon Boston Jr. / B.J. Boston Jr.,waived,waived,relinquished,Brandon Boston Jr. / B.J. Boston Jr.,1630527,Brandon Boston Jr.,slash_variant
 2026-10-17,Bulls,,Drew Peterson,waived,waived,relinquished,Drew Peterson,1641809,Drew Peterson,exact
 2026-10-17,Bulls,,Jalen Bridges,waived,waived,relinquished,Jalen Bridges,1641779,Jalen Bridges,exact
 2026-10-17,Bulls,,Orlando Robinson,waived,waived,relinquished,Orlando Robinson,1631115,Orlando Robinson,exact
-2026-10-09,Cavaliers,,Curtis Jones,waived,waived,relinquished,Curtis Jones,1642938,Curtis Jones,exact
-2026-10-09,Cavaliers,,Kadary Richmond,waived,waived,relinquished,Kadary Richmond,1642955,Kadary Richmond,exact
-2026-10-14,Cavaliers,,Jaxson Robinson / Jax Robinson,waived,waived,relinquished,Jaxson Robinson / Jax Robinson,1642283,Jaxson Robinson,nba_api_static
 2026-10-17,Cavaliers,,Noam Yaacov,waived,waived,relinquished,Noam Yaacov,1643037,Noam Yaacov,nba_api_static
 2026-10-17,Cavaliers,,Rashaun Agee,waived,waived,relinquished,Rashaun Agee,1643772,Rashaun Agee,nba_api_static
 2026-10-17,Cavaliers,,Zack Austin,waived,waived,relinquished,Zack Austin,1643113,Zack Austin,nba_api_static
 2026-10-17,Cavaliers,,Tre'Von Spillers,waived,waived,relinquished,Tre'Von Spillers,,,
-2026-10-12,Mavericks,,Christopher Mantis,waived,waived,relinquished,Christopher Mantis,,,
-2026-10-12,Mavericks,,Darin Green Jr.,waived,waived,relinquished,Darin Green Jr.,,,
-2026-10-12,Mavericks,,Matt Cross,waived,waived,relinquished,Matt Cross,,,
-2026-10-13,Mavericks,,Matt Cross,waived,waived,relinquished,Matt Cross,,,
+2026-11-05,Cavaliers,,Riley Minix,waived,waived,relinquished,Riley Minix,1642434,Riley Minix,exact
+2026-11-07,Cavaliers,,Tristan Enaruna,waived,waived,relinquished,Tristan Enaruna,1642400,Tristan Enaruna,exact
 2026-10-15,Mavericks,,Jorge Diaz Graham / Jorge Diaz-Graham,waived,waived,relinquished,Jorge Diaz Graham / Jorge Diaz-Graham,,,
 2026-10-15,Mavericks,,Guillermo Diaz Graham,waived,waived,relinquished,Guillermo Diaz Graham,,,
 2026-10-17,Mavericks,,John Poulakidas,waived,waived,relinquished,John Poulakidas,1642967,John Poulakidas,exact
 2026-10-17,Mavericks,,Seth Lundy,waived,waived,relinquished,Seth Lundy,1641754,Seth Lundy,exact
-2026-10-17,Mavericks,Cooper Flagg,,team exercised contract option,,,Cooper Flagg,1642843,Cooper Flagg,exact
+2026-10-17,Mavericks,Cooper Flagg,,team exercised contract option through 2027-28,,,Cooper Flagg,1642843,Cooper Flagg,exact
 2026-10-19,Mavericks,,Dwight Powell,waived,waived,relinquished,Dwight Powell,203939,Dwight Powell,exact
-2026-09-30,Nuggets,,K.J. Simpson,waived,waived,relinquished,K.J. Simpson,1642354,KJ Simpson,normalized
-2026-10-12,Nuggets,,Lonnie Walker IV,waived,waived,relinquished,Lonnie Walker IV,1629022,Lonnie Walker IV,exact
-2026-10-13,Nuggets,,Pedro Bradshaw,waived,waived,relinquished,Pedro Bradshaw,,,
-2026-10-14,Nuggets,,Steven Crowl,waived,waived,relinquished,Steven Crowl,,,
+2026-10-28,Mavericks,Zaccharie Risacher,,team exercised contract option through 2027-28,,,Zaccharie Risacher,1642258,Zaccharie Risacher,exact
 2026-10-17,Nuggets,,Coleman Hawkins,waived,waived,relinquished,Coleman Hawkins,1641746,Coleman Hawkins,nba_api_static
 2026-10-17,Nuggets,,Dane Goodwin,waived,waived,relinquished,Dane Goodwin,1641863,Dane Goodwin,nba_api_static
 2026-10-17,Nuggets,,Emanuel Miller,waived,waived,relinquished,Emanuel Miller,1641801,Emanuel Miller,exact
-2026-09-27,Pistons,,Gary Harris,waived,waived,relinquished,Gary Harris,203914,Gary Harris,exact
+2026-11-03,Nuggets,,DaRon Holmes II,team declined contract option for 2027-28,,,DaRon Holmes II,1641747,DaRon Holmes II,exact
 2026-10-17,Pistons,,Brice Williams,waived,waived,relinquished,Brice Williams,1642924,Brice Williams,nba_api_static
 2026-10-17,Pistons,,John Ukomadu,waived,waived,relinquished,John Ukomadu,1642578,John Ukomadu,nba_api_static
-2026-09-27,Warriors,,Nicholas Boyd / Nick Boyd,waived,waived,relinquished,Nicholas Boyd / Nick Boyd,,,
-2026-10-11,Warriors,,Miles Kelly,waived,waived,relinquished,Miles Kelly,1642939,Miles Kelly,exact
 2026-10-17,Warriors,,Alex Toohey,waived,waived,relinquished,Alex Toohey,1642893,Alex Toohey,nba_api_static
 2026-10-17,Warriors,,Dalen Terry,waived,waived,relinquished,Dalen Terry,1631207,Dalen Terry,exact
 2026-10-17,Warriors,,Tyler Burton,waived,waived,relinquished,Tyler Burton,1631174,Tyler Burton,exact
-2026-10-01,Rockets,,Rafael Castro,waived,waived,relinquished,Rafael Castro,1643572,Rafael Castro,nba_api_static
 2026-10-17,Rockets,,Bryce Harris,waived,waived,relinquished,Bryce Harris,,,
 2026-10-17,Rockets,,Caleb McConnell,waived,waived,relinquished,Caleb McConnell,,,
 2026-10-17,Rockets,,Cameron Matthews,waived,waived,relinquished,Cameron Matthews,,,
@@ -11234,69 +11301,49 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2026-10-17,Pacers,,James Johnson,waived,waived,relinquished,James Johnson,201949,James Johnson,exact
 2026-10-17,Pacers,,Keba Keita,waived,waived,relinquished,Keba Keita,1643627,Keba Keita,nba_api_static
 2026-10-17,Pacers,,Rienk Mast,waived,waived,relinquished,Rienk Mast,1643792,Rienk Mast,nba_api_static
-2026-09-26,Clippers,,Hunter Sallis,waived,waived,relinquished,Hunter Sallis,1642282,Hunter Sallis,exact
-2026-09-26,Clippers,,Jason Preston,waived,waived,relinquished,Jason Preston,1630554,Jason Preston,exact
-2026-10-06,Clippers,,Fletcher Loyer,waived,waived,relinquished,Fletcher Loyer,,,
-2026-10-12,Clippers,,Yuki Kawamura,waived,waived,relinquished,Yuki Kawamura,1642530,Yuki Kawamura,exact
-2026-10-14,Clippers,,Cameron Christie / Cam Christie,waived,waived,relinquished,Cameron Christie / Cam Christie,1642353,Cam Christie,slash_variant
-2026-10-14,Clippers,,DeAndre Williams,waived,waived,relinquished,DeAndre Williams,,,
 2026-10-15,Clippers,,Fletcher Loyer,waived,waived,relinquished,Fletcher Loyer,,,
 2026-10-16,Clippers,,Nathan Mensah,waived,waived,relinquished,Nathan Mensah,1641877,Nathan Mensah,index_master
 2026-10-17,Clippers,,Blake Wesley,waived,waived,relinquished,Blake Wesley,1631104,Blake Wesley,exact
 2026-10-17,Clippers,,Jahmyl Telfort,waived,waived,relinquished,Jahmyl Telfort,1643141,Jahmyl Telfort,exact
 2026-10-17,Clippers,,Miye Oni,waived,waived,relinquished,Miye Oni,1629671,Miye Oni,exact
-2026-09-27,Lakers,,Chase Ross,waived,waived,relinquished,Chase Ross,,,
-2026-09-27,Lakers,,Meechie Johnson,waived,waived,relinquished,Meechie Johnson,,,
-2026-10-09,Lakers,,William Kyle,waived,waived,relinquished,William Kyle,,,
-2026-10-14,Lakers,,Cole Swider,waived,waived,relinquished,Cole Swider,1631306,Cole Swider,exact
-2026-10-14,Lakers,,Jahmir Young,waived,waived,relinquished,Jahmir Young,1642443,Jahmir Young,exact
+2026-10-29,Clippers,Yanic Konan Niederhauser,,team exercised contract option through 2027-28,,,Yanic Konan Niederhauser,1642949,Yanic Konan Niederhäuser,normalized
 2026-10-17,Lakers,,Aniwaniwa Tait-Jones,waived,waived,relinquished,Aniwaniwa Tait-Jones,,,
 2026-10-17,Lakers,,Rafael Castro,waived,waived,relinquished,Rafael Castro,1643572,Rafael Castro,nba_api_static
 2026-10-19,Lakers,,Dalton Knecht,waived,waived,relinquished,Dalton Knecht,1642261,Dalton Knecht,exact
-2026-09-26,Grizzlies,,Brendan Hausen,waived,waived,relinquished,Brendan Hausen,,,
-2026-09-26,Grizzlies,,Eric Dixon,waived,waived,relinquished,Eric Dixon,,,
-2026-09-26,Grizzlies,,Kira Lewis Jr.,waived,waived,relinquished,Kira Lewis Jr.,1630184,Kira Lewis Jr.,exact
-2026-09-26,Grizzlies,,Yuri Collins,waived,waived,relinquished,Yuri Collins,1641879,Yuri Collins,exact
-2026-09-28,Grizzlies,,Lawson Lovering,waived,waived,relinquished,Lawson Lovering,1643133,Lawson Lovering,exact
-2026-10-02,Grizzlies,,Jordan Hawkins,waived,waived,relinquished,Jordan Hawkins,1641722,Jordan Hawkins,exact
+2026-10-28,Lakers,,A.K. Okereke,waived,waived,relinquished,A.K. Okereke,1643758,AK Okereke,nba_api_static
+2026-11-10,Lakers,,Lawson Lovering,waived,waived,relinquished,Lawson Lovering,1643133,Lawson Lovering,exact
 2026-10-17,Grizzlies,,Zach Cleveland,waived,waived,relinquished,Zach Cleveland,,,
 2026-10-19,Grizzlies,,Micah Peavy,waived,waived,relinquished,Micah Peavy,1642877,Micah Peavy,exact
 2026-10-19,Grizzlies,,Walter Clayton Jr.,waived,waived,relinquished,Walter Clayton Jr.,1642383,Walter Clayton Jr.,exact
-2026-10-09,Heat,,Dennis Smith Jr.,waived,waived,relinquished,Dennis Smith Jr.,1628372,Dennis Smith Jr.,exact
-2026-10-09,Heat,,J'Vonne Hadley,waived,waived,relinquished,J'Vonne Hadley,,,
-2026-10-09,Heat,,Lester Quinones,waived,waived,relinquished,Lester Quinones,1631311,Lester Quiñones,normalized
+2026-11-07,Grizzlies,,Carson Cooper,waived,waived,relinquished,Carson Cooper,1643721,Carson Cooper,exact
 2026-10-15,Heat,,Ian Schieffelin,waived,waived,relinquished,Ian Schieffelin,1643867,Ian Schieffelin,nba_api_static
 2026-10-17,Heat,,Bez Mbeng,waived,waived,relinquished,Bez Mbeng,1643016,Bez Mbeng,exact
 2026-10-17,Heat,,Ezra Ausar,waived,waived,relinquished,Ezra Ausar,,,
 2026-10-17,Heat,,Kylor Kelley,waived,waived,relinquished,Kylor Kelley,1630283,Kylor Kelley,exact
-2026-10-05,Bucks,,John Butler Jr.,waived,waived,relinquished,John Butler Jr.,1631219,John Butler Jr.,exact
 2026-10-17,Bucks,,Jake Stephens,waived,waived,relinquished,Jake Stephens,1641868,Jake Stephens,nba_api_static
 2026-10-17,Bucks,,Johni Broome,waived,waived,relinquished,Johni Broome,1641780,Johni Broome,exact
 2026-10-17,Bucks,,Pete Nance,waived,waived,relinquished,Pete Nance,1631250,Pete Nance,exact
 2026-10-17,Bucks,,Marcus Garrett,waived,waived,relinquished,Marcus Garrett,1630585,Marcus Garrett,exact
 2026-10-19,Bucks,,Kevin Porter Jr.,waived,waived,relinquished,Kevin Porter Jr.,1629645,Kevin Porter Jr.,exact
+2026-11-02,Bucks,Kasparas Jakucionis,,team exercised contract option through 2027-28,,,Kasparas Jakucionis,1642857,Kasparas Jakučionis,normalized
+2026-11-02,Bucks,Kel'el Ware,,team exercised contract option through 2027-28,,,Kel'el Ware,1642276,Kel'el Ware,exact
 2026-10-17,Timberwolves,,Antonio Reeves,waived,waived,relinquished,Antonio Reeves,1641810,Antonio Reeves,exact
 2026-10-17,Timberwolves,,Drew Timme,waived,waived,relinquished,Drew Timme,1631166,Drew Timme,exact
 2026-10-17,Timberwolves,,Enrique Freeman,waived,waived,relinquished,Enrique Freeman,1642402,Enrique Freeman,exact
 2026-10-17,Timberwolves,,Kenyon Martin Jr. / K.J. Martin,waived,waived,relinquished,Kenyon Martin Jr. / K.J. Martin,,,
 2026-10-17,Timberwolves,,Norchad Omier,waived,waived,relinquished,Norchad Omier,1641807,Norchad Omier,exact
-2026-10-09,Pelicans,,Christian Koloko,waived,waived,relinquished,Christian Koloko,1631132,Christian Koloko,exact
-2026-10-12,Pelicans,,Caleb Houstan,waived,waived,relinquished,Caleb Houstan,1631216,Caleb Houstan,exact
+2026-10-30,Timberwolves,Joan Beringer,,team exercised contract option through 2027-28,,,Joan Beringer,1642866,Joan Beringer,exact
+2026-10-30,Timberwolves,Terrence Shannon Jr.,,team exercised contract option through 2027-28,,,Terrence Shannon Jr.,1630545,Terrence Shannon Jr.,exact
+2026-11-03,Timberwolves,,Enrique Freeman,waived,waived,relinquished,Enrique Freeman,1642402,Enrique Freeman,exact
 2026-10-16,Pelicans,,Hunter Dickinson,waived,waived,relinquished,Hunter Dickinson,1630621,Hunter Dickinson,exact
 2026-10-17,Pelicans,,Jalon Moore,waived,waived,relinquished,Jalon Moore,1642922,Jalon Moore,nba_api_static
 2026-10-17,Pelicans,,Kobe Bufkin,waived,waived,relinquished,Kobe Bufkin,1641723,Kobe Bufkin,exact
-2026-09-26,Knicks,,Jaden Akins,waived,waived,relinquished,Jaden Akins,1643022,Jaden Akins,exact
-2026-09-27,Knicks,,Bryson Warren,waived,waived,relinquished,Bryson Warren,,,
-2026-09-30,Knicks,,John Konchar,waived,waived,relinquished,John Konchar,1629723,John Konchar,exact
-2026-09-30,Knicks,,N'Faly Dante,waived,waived,relinquished,N'Faly Dante,1642368,N'Faly Dante,exact
-2026-09-30,Knicks,,Toby Okani,waived,waived,relinquished,Toby Okani,1643253,Toby Okani,exact
 2026-10-15,Knicks,,Ochai Agbaji,waived,waived,relinquished,Ochai Agbaji,1630534,Ochai Agbaji,exact
 2026-10-15,Knicks,,Tony Bradley,waived,waived,relinquished,Tony Bradley,1628396,Tony Bradley,exact
 2026-10-15,Knicks,,Drew Eubanks,waived,waived,relinquished,Drew Eubanks,1629234,Drew Eubanks,exact
 2026-10-17,Knicks,,Bruce Brown,waived,waived,relinquished,Bruce Brown,1628971,Bruce Brown,exact
 2026-10-17,Knicks,,Dink Pate,waived,waived,relinquished,Dink Pate,,,
 2026-10-23,Knicks,,Kevin McCullar Jr.,waived,waived,relinquished,Kevin McCullar Jr.,1641755,Kevin McCullar Jr.,exact
-2026-10-06,Thunder,,Robert McCray V,waived,waived,relinquished,Robert McCray V,,,
 2026-10-16,Thunder,,Andrew Holifield,waived,waived,relinquished,Andrew Holifield,1643808,Andrew Holifield,nba_api_static
 2026-10-16,Thunder,,Anthony Pritchard,waived,waived,relinquished,Anthony Pritchard,1643208,Anthony Pritchard,nba_api_static
 2026-10-16,Thunder,,Zhaire Smith,waived,waived,relinquished,Zhaire Smith,1629015,Zhaire Smith,exact
@@ -11305,9 +11352,8 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2026-10-17,Thunder,,Lamar Wilkerson,waived,waived,relinquished,Lamar Wilkerson,,,
 2026-10-17,Thunder,,Nate Johnson (b),waived,waived,relinquished,Nate Johnson (b),,,
 2026-10-17,Thunder,,Buddy Boeheim,waived,waived,relinquished,Buddy Boeheim,1631205,Buddy Boeheim,exact
-2026-10-23,Thunder,,Otega Oweh,waived,waived,relinquished,Otega Oweh,1642923,Otega Oweh,nba_api_static
-2026-10-05,Magic,,Mike Sharavjamts,waived,waived,relinquished,Mike Sharavjamts,,,
-2026-10-06,Magic,,Johnell Davis,waived,waived,relinquished,Johnell Davis,,,
+2026-10-24,Thunder,,Otega Oweh,waived,waived,relinquished,Otega Oweh,1642923,Otega Oweh,nba_api_static
+2026-11-08,Thunder,,Dalen Terry,waived,waived,relinquished,Dalen Terry,1631207,Dalen Terry,exact
 2026-10-16,Magic,,J.D. Davison,waived,waived,relinquished,J.D. Davison,1631120,JD Davison,normalized
 2026-10-16,Magic,,Kevin Knox II,waived,waived,relinquished,Kevin Knox II,1628995,Kevin Knox II,exact
 2026-10-16,Magic,,Malaki Branham,waived,waived,relinquished,Malaki Branham,1631103,Malaki Branham,exact
@@ -11326,51 +11372,38 @@ date,team,acquired,relinquished,notes,move_type,direction,player_string,player_i
 2026-10-19,Suns,,C.J. Huntley,waived,waived,relinquished,C.J. Huntley,1643047,CJ Huntley,normalized
 2026-10-19,Suns,,Koby Brea,waived,waived,relinquished,Koby Brea,1642886,Koby Brea,exact
 2026-10-19,Suns,Drew Timme,,claimed off waivers (from Timberwolves),claimed,acquired,Drew Timme,1631166,Drew Timme,exact
-2026-09-30,Blazers,,Hyunjung Lee / Lee Hyun-jung,waived,waived,relinquished,Hyunjung Lee / Lee Hyun-jung,,,
-2026-10-06,Blazers,,Jaylen Martin,waived,waived,relinquished,Jaylen Martin,1641798,Jaylen Martin,exact
 2026-10-16,Blazers,,Caleb Houstan,waived,waived,relinquished,Caleb Houstan,1631216,Caleb Houstan,exact
 2026-10-17,Blazers,,Jeremy Sochan,waived,waived,relinquished,Jeremy Sochan,1631110,Jeremy Sochan,exact
-2026-10-04,Kings,,Sean East II,waived,waived,relinquished,Sean East II,,,
-2026-10-04,Kings,,Viktor Lakhin,waived,waived,relinquished,Viktor Lakhin,,,
-2026-10-07,Kings,,Trhae Mitchell,waived,waived,relinquished,Trhae Mitchell,,,
-2026-10-12,Kings,,Aaron Nkrumah,waived,waived,relinquished,Aaron Nkrumah,1643635,Aaron Nkrumah,nba_api_static
-2026-10-12,Kings,,Damari Monsanto,waived,waived,relinquished,Damari Monsanto,1643368,Damari Monsanto,nba_api_static
+2026-10-29,Blazers,Donovan Clingan,,team exercised contract option through 2027-28,,,Donovan Clingan,1642270,Donovan Clingan,exact
+2026-10-29,Blazers,Yang Hansen / Hansen Yang,,team exercised contract option through 2027-28,,,Yang Hansen / Hansen Yang,1642905,Yang Hansen,slash_variant
 2026-10-15,Kings,,David Muoka,waived,waived,relinquished,David Muoka,,,
 2026-10-16,Kings,,Elfrid Payton,waived,waived,relinquished,Elfrid Payton,203901,Elfrid Payton,exact
 2026-10-16,Kings,,Tristen Newton,waived,waived,relinquished,Tristen Newton,1641803,Tristen Newton,exact
 2026-10-16,Kings,,Viktor Lakhin,waived,waived,relinquished,Viktor Lakhin,,,
 2026-10-19,Kings,,Adam Flagler,waived,waived,relinquished,Adam Flagler,1641745,Adam Flagler,exact
-2026-10-13,Spurs,,R.J. Davis,waived,waived,relinquished,R.J. Davis,1642930,R.J. Davis,nba_api_static
-2026-10-14,Spurs,,Malik Williams,waived,waived,relinquished,Malik Williams,1642013,Malik Williams,exact
-2026-10-14,Spurs,,Taelon Peter,waived,waived,relinquished,Taelon Peter,1643007,Taelon Peter,exact
-2026-10-14,Spurs,,Terry Taylor,waived,waived,relinquished,Terry Taylor,1630678,Terry Taylor,exact
+2026-10-26,Kings,Nique Clifford,,team exercised contract option through 2027-28,,,Nique Clifford,1642363,Nique Clifford,exact
 2026-10-15,Spurs,,Jon Elmore,waived,waived,relinquished,Jon Elmore,1631399,Jon Elmore,nba_api_static
 2026-10-16,Spurs,,Kendall Brown,waived,waived,relinquished,Kendall Brown,1631112,Kendall Brown,exact
-2026-10-17,Spurs,Carter Bryant,,team exercised contract option,,,Carter Bryant,1642868,Carter Bryant,exact
-2026-10-17,Spurs,Dylan Harper,,team exercised contract option,,,Dylan Harper,1642844,Dylan Harper,exact
-2026-10-17,Spurs,Stephon Castle,,team exercised contract option,,,Stephon Castle,1642264,Stephon Castle,exact
-2026-10-05,Raptors,,Andre Jackson Jr.,waived,waived,relinquished,Andre Jackson Jr.,1641748,Andre Jackson Jr.,exact
-2026-10-12,Raptors,,Chucky Hepburn,waived,waived,relinquished,Chucky Hepburn,1642935,Chucky Hepburn,exact
-2026-10-14,Raptors,,Trey Jemison III,waived,waived,relinquished,Trey Jemison III,1641998,Trey Jemison III,exact
+2026-10-17,Spurs,Carter Bryant,,team exercised contract option through 2027-28,,,Carter Bryant,1642868,Carter Bryant,exact
+2026-10-17,Spurs,Dylan Harper,,team exercised contract option through 2027-28,,,Dylan Harper,1642844,Dylan Harper,exact
+2026-10-17,Spurs,Stephon Castle,,team exercised contract option through 2027-28,,,Stephon Castle,1642264,Stephon Castle,exact
 2026-10-17,Raptors,,Jalen Celestine,waived,waived,relinquished,Jalen Celestine,,,
 2026-10-17,Raptors,,Jamarion Sharp,waived,waived,relinquished,Jamarion Sharp,1642481,Jamarion Sharp,nba_api_static
 2026-10-17,Raptors,,Nimari Burnett,waived,waived,relinquished,Nimari Burnett,1643718,Nimari Burnett,nba_api_static
 2026-10-17,Raptors,,Tyreke Key,waived,waived,relinquished,Tyreke Key,1642615,Tyreke Key,nba_api_static
 2026-10-17,Raptors,,Tyson Degenhart,waived,waived,relinquished,Tyson Degenhart,1643091,Tyson Degenhart,nba_api_static
-2026-10-01,Jazz,,Jaelen House,waived,waived,relinquished,Jaelen House,,,
-2026-10-06,Jazz,,Terrell Brown Jr.,waived,waived,relinquished,Terrell Brown Jr.,,,
-2026-10-13,Jazz,,Mohamed Wague,waived,waived,relinquished,Mohamed Wague,1643753,Mohamed Wague,nba_api_static
-2026-10-14,Jazz,,Taylor Funk,waived,waived,relinquished,Taylor Funk,1641917,Taylor Funk,nba_api_static
-2026-10-14,Jazz,,Chance Moore,waived,waived,relinquished,Chance Moore,,,
 2026-10-17,Jazz,,Jonas Aidoo,waived,waived,relinquished,Jonas Aidoo,1643265,Jonas Aidoo,nba_api_static
 2026-10-17,Jazz,,Tamar Bates,waived,waived,relinquished,Tamar Bates,1642926,Tamar Bates,nba_api_static
 2026-10-17,Jazz,Tony Bradley,,claimed off waivers (from Knicks),claimed,acquired,Tony Bradley,1628396,Tony Bradley,exact
 2026-10-21,Jazz,,Blake Hinson,waived,waived,relinquished,Blake Hinson,1642396,Blake Hinson,exact
-2026-09-27,Wizards,,KeShawn Murphy,waived,waived,relinquished,KeShawn Murphy,,,
-2026-10-02,Wizards,,Steve Settle III,waived,waived,relinquished,Steve Settle III,,,
-2026-10-05,Wizards,,Jazian Gortman,waived,waived,relinquished,Jazian Gortman,1641789,Jazian Gortman,exact
-2026-10-10,Wizards,,Skal Labissiere,waived,waived,relinquished,Skal Labissiere,1627746,Skal Labissiere,exact
+2026-11-02,Jazz,,Isaiah Collier,team declined contract option for 2027-28,,,Isaiah Collier,1642268,Isaiah Collier,exact
+2026-11-02,Jazz,Airious Bailey / Ace Bailey,,team exercised contract option through 2027-28,,,Airious Bailey / Ace Bailey,1642846,Ace Bailey,slash_variant
 2026-10-17,Wizards,,Alondes Williams,waived,waived,relinquished,Alondes Williams,1631214,Alondes Williams,exact
 2026-10-17,Wizards,,Chris Livingston,waived,waived,relinquished,Chris Livingston,1641753,Chris Livingston,exact
 2026-10-17,Wizards,,Trevor Keels,waived,waived,relinquished,Trevor Keels,1631211,Trevor Keels,exact
 2026-10-17,Wizards,,Nolan Hickman,waived,waived,relinquished,Nolan Hickman,,,
+2026-11-01,Wizards,Alex Sarr,,team exercised contract option through 2027-28,,,Alex Sarr,1642259,Alex Sarr,exact
+2026-11-01,Wizards,Carlton Carrington / Bub Carrington,,team exercised contract option through 2027-28,,,Carlton Carrington / Bub Carrington,1642267,Bub Carrington,slash_variant
+2026-11-01,Wizards,Kyshawn George,,team exercised contract option through 2027-28,,,Kyshawn George,1642273,Kyshawn George,exact
+2026-11-01,Wizards,Tre Johnson,,team exercised contract option through 2027-28,,,Tre Johnson,1642848,Tre Johnson,exact
+2026-11-01,Wizards,Will Riley,,team exercised contract option through 2027-28,,,Will Riley,1642860,Will Riley,exact
